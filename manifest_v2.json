@@ -1,0 +1,49 @@
+{
+  "item": {
+    "id": "com.nekopotato.thewhitenightInlatesummer",
+    "restype": "quick_app",
+    "name": "夏末白夜",
+    "description": "小米手环非官方移植的《夏末白夜》，现免费提供给大家游玩，欢迎大家的游玩，有bug请及时指出。\n\n>故事梗概：暑假第三天，白月高中的周腾照旧和葛城昼夜颠倒地打着游戏，直到白月公园那个怪谈又被提起—— 在 8 月 31 日留下深刻遗憾的人，会被永远困在 8 月 32 日。\n开学报到当天，一名男学生失踪了。自称「看得见」的后辈、总是笑着的少女，还有那间叫「星期八」的咖啡厅， 把这个夏天一点点拖向不对劲的地方。\n\n**源代码可任由大家fork（可以的话求pr和star），感谢大家支持**",
+    "preview": [
+      "media/01-标题.png",
+      "media/02-正文.png",
+      "media/03-选项.png",
+      "media/06-CG鉴赏.png",
+      "media/10-看CG.png",
+      "media/08-关于.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "MC",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "QQ交流群",
+      "url": "https://qm.qq.com/q/Q9XFon2i8E",
+      "icon": "chat-dots"
+    },
+    {
+      "title": "项目主页",
+      "url": "https://band.nekogirlpotato.top/",
+      "icon": "globe"
+    },
+    {
+      "title": "Github源码",
+      "url": "https://github.com/mcpotato1123/thewhitenightinlatesummer-band",
+      "icon": "github-logo"
+    }
+  ],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0",
+      "file_name": "downloads/com.nekopotato.thewhitenightInlatesummer.release.1.0.rpk",
+      "versionCode": 21
+    }
+  },
+  "ext": {}
+}
